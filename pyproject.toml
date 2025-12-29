@@ -1,0 +1,21 @@
+[project]
+name = "pdf-to-structured-text"
+version = "0.1.0"
+description = "Convert PDFs to structured Markdown text"
+readme = "README.md"
+authors = [
+	{ name = "Mohammad H"}
+]
+license = { text = "MIT" }
+dependencies = [
+	"pymupdf"
+]
+requires-python = ">=3.7"
+keywords = ["pdf", "markdown", "converter", "text extraction"]
+classifiers = [
+	"Programming Language :: Python :: 3",
+	"License :: OSI Approved :: MIT License",
+	"Operating System :: OS Independent",
+	"Topic :: Text Processing :: Markup :: Markdown",
+	"Topic :: Utilities"
+]
